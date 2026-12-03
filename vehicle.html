@@ -160,7 +160,7 @@
         <img src="images/${car.image}" alt="${car.make} ${car.model}">
         <div class="vehicle-details">
           <h2>${car.year} ${car.make} ${car.model}</h2>
-          <p><span>Price:</span> $${car.price}</p>
+          <p><span>Price:</span> ${car.price === "Contact for pricing" ? car.price : "$" + car.price}</p>
           <p><span>Mileage:</span> ${car.mileage}</p>
           <p><span>Type:</span> ${car.type}</p>
           <p><span>Description:</span> ${car.description || 'N/A'}</p>
