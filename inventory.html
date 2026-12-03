@@ -3,204 +3,67 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Inventory | Vero Motor Group</title>
-
-<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<meta http-equiv="Pragma" content="no-cache">
-<meta http-equiv="Expires" content="0">
-
+<meta name="description" content="Explore available vehicles from Vero Motor Group. Browse luxury, performance, trucks and SUVs, or contact us for a tailored vehicle search.">
+<meta name="theme-color" content="#080808">
+<title>Available Vehicles | Vero Motor Group</title>
+<link rel="icon" href="favicon.ico" type="image/x-icon">
 <style>
-  body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: #000;
-    color: #fff;
-  }
-
-  /* GLOBAL HEADER */
-  nav {
-    background: #111;
-    padding: 20px 30px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    position: sticky;
-    top: 0;
-    z-index: 20;
-    height: 90px;
-    border-bottom: 2px solid #BFA100;
-  }
-
-  .logo img {
-    height: 70px;
-    object-fit: contain;
-  }
-
-  nav ul {
-    list-style: none;
-    display: flex;
-    gap: 28px;
-    margin: 0;
-    padding: 0;
-  }
-
-  nav ul li a {
-    color: #f5f5f5;
-    text-decoration: none;
-    font-size: 1.05rem;
-  }
-
-  nav ul li a:hover,
-  nav ul li a.active {
-    color: #BFA100;
-  }
-
-  /* INVENTORY GRID */
-  #inventory-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 25px;
-    padding: 40px 50px;
-  }
-
-  .car-card {
-    background: #111;
-    padding: 15px;
-    border: 1px solid #222;
-    border-radius: 6px;
-    cursor: pointer;
-    transition: all 0.3s ease;
-  }
-
-  .car-card:hover {
-    border-color: #BFA100;
-    transform: translateY(-3px);
-  }
-
-  .car-card img {
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
-    border-radius: 4px;
-  }
-
-  .car-card h3 {
-    margin: 10px 0 5px 0;
-    color: #BFA100;
-  }
-
-  .car-card p {
-    margin: 4px 0;
-    font-size: 0.95rem;
-    color: #ccc;
-  }
-
-  /* GLOBAL FOOTER */
-  footer {
-    background: #111;
-    padding: 25px;
-    text-align: center;
-    color: #ccc;
-    font-size: 0.9rem;
-    border-top: 1px solid #222;
-  }
-
-  footer p {
-    margin: 6px 0;
-  }
-
-  /* MOBILE HEADER CENTER */
-  @media (max-width: 600px) {
-    nav {
-      flex-direction: column;
-      align-items: center;
-      height: auto;
-      padding: 15px 20px;
-    }
-    nav ul {
-      flex-direction: column;
-      gap: 15px;
-      margin-top: 10px;
-    }
-  }
-
-  @media (max-width: 480px) {
-    #inventory-container {
-      padding: 20px 10px;
-      gap: 15px;
-    }
-  }
-
+:root{--bg:#080808;--panel:#111;--gold:#c6a75e;--gold2:#dfc27d;--text:#f5f3ed;--muted:#aaa69d;--line:#292722}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit}
+header{position:sticky;top:0;z-index:20;background:rgba(8,8,8,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(198,167,94,.45)}
+nav{max-width:1240px;margin:auto;min-height:88px;padding:12px 28px;display:flex;align-items:center;justify-content:space-between;gap:24px}.logo img{height:62px;max-width:190px;object-fit:contain}
+nav ul{list-style:none;display:flex;align-items:center;gap:27px;margin:0;padding:0}nav a{text-decoration:none;color:#eee;font-size:.91rem;letter-spacing:.02em;transition:color .2s}nav a:hover,nav a.active{color:var(--gold2)}
+.hero{max-width:1240px;margin:auto;padding:78px 28px 48px;border-bottom:1px solid var(--line)}.eyebrow{color:var(--gold2);font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700}.hero h1{font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.04;letter-spacing:-.045em;font-weight:500;margin:16px 0 18px}.hero h1 span{color:var(--gold)}.hero p{max-width:650px;color:var(--muted);font-size:1.04rem;margin:0}.stats{display:flex;gap:44px;margin-top:36px}.stat strong{display:block;color:var(--gold2);font-size:1.8rem;font-weight:500}.stat span{font-size:.76rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+main{max-width:1240px;margin:auto;padding:36px 28px 90px}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:26px}.filters{display:flex;gap:9px;flex-wrap:wrap}.filter{border:1px solid #39352b;background:transparent;color:#ccc;padding:10px 15px;border-radius:2px;font-size:.82rem;cursor:pointer}.filter.active,.filter:hover{border-color:var(--gold);color:var(--gold2);background:#17140e}.search{background:#111;border:1px solid #333;color:white;padding:11px 14px;min-width:min(280px,100%);border-radius:2px;font-size:.88rem}.count{color:var(--muted);font-size:.82rem;margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.card{background:var(--panel);border:1px solid var(--line);min-width:0;transition:transform .2s,border-color .2s;cursor:pointer}.card:hover{transform:translateY(-3px);border-color:#76633c}
+.visual{height:150px;position:relative;overflow:hidden;background:linear-gradient(135deg,#1a1916,#0d0d0d 65%,#19160f);display:flex;align-items:center;justify-content:center;gap:18px;padding:18px;border-bottom:1px solid #27241d}.visual:before{content:"";position:absolute;width:78%;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);bottom:30px;opacity:.6}.visual:after{content:"";position:absolute;width:55%;height:55px;border:1px solid rgba(198,167,94,.22);border-radius:50%;filter:blur(1px);transform:scaleX(1.8);bottom:9px}.visual-logo{position:relative;z-index:1;width:min(46%,180px);max-height:66px;object-fit:contain;filter:drop-shadow(0 3px 8px rgba(0,0,0,.55))}.available{position:relative;z-index:2;display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;background:#c6a75e;color:#090909;border:1px solid rgba(255,255,255,.24);box-shadow:0 5px 16px rgba(0,0,0,.35);font-size:.68rem;letter-spacing:.12em;font-weight:800;padding:9px 12px;transform:rotate(-4deg)}
+.card-body{padding:18px 18px 20px}.meta{display:flex;justify-content:space-between;gap:8px;align-items:center;color:var(--gold2);font-size:.7rem;text-transform:uppercase;letter-spacing:.12em}.card h2{font-size:1.08rem;line-height:1.35;font-weight:600;margin:9px 0 7px}.mileage{font-size:.78rem;color:#c4c0b6;margin:0 0 7px}.price{font-size:.88rem;color:#f2eee4;margin:0 0 10px}.desc{font-size:.86rem;color:var(--muted);line-height:1.65;margin:0}.source{display:inline-block;border-top:1px solid #302d26;margin-top:16px;padding-top:12px;color:#b4ad9d;font-size:.69rem;letter-spacing:.07em;text-transform:uppercase}.empty{color:var(--muted);padding:40px 0}
+footer{border-top:1px solid var(--line);background:#0d0d0d;padding:28px;text-align:center;color:#999;font-size:.82rem}footer p{margin:5px 0}footer .tagline{color:var(--gold2);letter-spacing:.15em;text-transform:uppercase;font-size:.72rem;margin-bottom:12px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){nav{padding:12px 18px;align-items:flex-start;flex-direction:column;gap:10px}.logo img{height:48px}nav ul{gap:15px;flex-wrap:wrap}nav a{font-size:.8rem}.hero{padding:52px 20px 34px}.stats{gap:24px}.stat strong{font-size:1.5rem}main{padding:26px 16px 60px}.grid{grid-template-columns:1fr}.visual{height:135px}.toolbar{align-items:stretch}.search{width:100%}}
 </style>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-<!-- HEADER -->
-<header>
-  <nav>
-    <div class="logo">
-      <img src="images/logo.jpg" alt="Vero Motor Group Logo">
-    </div>
-
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="inventory.html" class="active">Available Vehicles</a></li>
-      <li><a href="recently-sold.html">Recently Sold</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </nav>
-</header>
-
-<!-- INVENTORY CONTAINER -->
-<div id="inventory-container">
-  <p style="color:#ccc; text-align:center;">Loading inventory...</p>
+<header><nav>
+<a class="logo" href="index.html" aria-label="Vero Motor Group home"><img src="images/logo.jpg" alt="Vero Motor Group"></a>
+<ul>
+<li><a href="index.html">Home</a></li><li><a class="active" href="inventory.html">Available Vehicles</a></li><li><a href="recently-sold.html">Recently Sold</a></li><li><a href="about.html">About</a></li><li><a class="nav-cta" href="contact.html">Contact</a></li>
+</ul></nav></header>
+<section class="hero">
+<div class="eyebrow">Vero Motor Group</div>
+<h1>Available <span>Vehicles.</span></h1>
+<p>Explore a selection of vehicles currently available through Vero Motor Group. Looking for something specific? We can source the right vehicle around you.</p>
+<div class="stats"><div class="stat"><strong id="vehicle-total">—</strong><span>Available now</span></div><div class="stat"><strong>All makes</strong><span>All categories</span></div><div class="stat"><strong>Client first</strong><span>Every time</span></div></div>
+</section>
+<main>
+<div class="toolbar">
+<div class="filters" role="group" aria-label="Filter available vehicles">
+<button class="filter active" data-filter="all">All vehicles</button><button class="filter" data-filter="Sedan">Cars</button><button class="filter" data-filter="Truck">Trucks</button><button class="filter" data-filter="SUV">SUVs</button>
 </div>
-
+<input class="search" id="search" type="search" placeholder="Search make or model..." aria-label="Search available vehicles">
+</div>
+<p class="count" id="count" aria-live="polite">Loading available vehicles…</p>
+<section class="grid" id="vehicles" aria-label="Available vehicles"><p class="empty">Loading available vehicles…</p></section>
+</main>
+<footer><p class="tagline">Start Moving Different.</p><p>© <span id="year"></span> Vero Motor Group. All Rights Reserved.</p><p>Unit #2, 13533 78 AVE, Surrey, BC V3W 0A8</p><p>604-991-2922 · info@veromotorgroup.com</p></footer>
 <script>
-  fetch('inventory.json')
-    .then(response => response.json())
-    .then(data => {
-      const container = document.getElementById('inventory-container');
-      container.innerHTML = '';
-
-      if (!data || data.length === 0) {
-        container.innerHTML = "<p>No vehicles available right now. Check back soon.</p>";
-        return;
-      }
-
-      data.forEach(car => {
-        const card = document.createElement('div');
-        card.className = "car-card";
-
-        card.addEventListener('click', () => {
-          window.location.href = `vehicle.html?id=${car.id}`;
-        });
-
-        card.innerHTML = `
-          <img src="images/${car.image}" alt="${car.make} ${car.model}">
-          <h3>${car.year} ${car.make} ${car.model}</h3>
-          <p>Price: ${car.price === "Contact for pricing" ? car.price : "$" + car.price}</p>
-          <p>Mileage: ${car.mileage}</p>
-        `;
-        container.appendChild(card);
-      });
-    })
-    .catch(error => {
-      console.error("Error loading inventory:", error);
-      document.getElementById('inventory-container').innerHTML = "<p>Error loading inventory.</p>";
-    });
+let vehicles=[];let activeFilter='all';
+const grid=document.getElementById('vehicles'),search=document.getElementById('search'),count=document.getElementById('count');
+function render(){
+ const term=search.value.trim().toLowerCase();
+ const shown=vehicles.filter(v=>(activeFilter==='all'||v.type===activeFilter)&&(!term||`${v.year} ${v.make} ${v.model}`.toLowerCase().includes(term)));
+ count.textContent=`Showing ${shown.length} of ${vehicles.length} vehicles`;
+ if(!shown.length){grid.innerHTML='<p class="empty">No matching vehicles. Try another search.</p>';return;}
+ grid.innerHTML=shown.map(v=>`<article class="card" tabindex="0" role="link" aria-label="View ${v.year} ${v.make} ${v.model}" onclick="window.location.href='vehicle.html?id=${encodeURIComponent(v.id)}'" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.location.href='vehicle.html?id=${encodeURIComponent(v.id)}'}">
+ <div class="visual" role="group" aria-label="Vero Motor Group available vehicle placeholder"><img class="visual-logo" src="images/logo.jpg" alt="Vero Motor Group"><span class="available">AVAILABLE</span></div>
+ <div class="card-body"><div class="meta"><span>${v.year}</span><span>${v.type||'Vehicle'}</span></div>
+ <h2>${v.make} ${v.model}</h2><p class="mileage">${v.mileage||''}</p><p class="price">${v.price==='Contact for pricing'?v.price:'$'+v.price}</p><p class="desc">${v.description||'Contact Vero Motor Group for details.'}</p>
+ <div class="source">${v.carfax||'Contact for details'}</div></div></article>`).join('');
+}
+document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));btn.classList.add('active');activeFilter=btn.dataset.filter;render();}));
+search.addEventListener('input',render);document.getElementById('year').textContent=new Date().getFullYear();
+fetch('inventory.json').then(r=>{if(!r.ok)throw new Error('Unable to load inventory');return r.json();}).then(data=>{vehicles=data;document.getElementById('vehicle-total').textContent=vehicles.length;render();}).catch(()=>{count.textContent='';grid.innerHTML='<p class="empty">Available vehicles are temporarily unavailable. Please contact Vero Motor Group for assistance.</p>';});
 </script>
-
-<!-- GLOBAL FOOTER -->
-<footer>
-  <p class="tagline">Start Moving Different.</p>
-  <p>© <span id="year"></span> Vero Motor Group. All Rights Reserved.</p>
-  <p>Unit #2, 13533 78 AVE, Surrey, BC V3W 0A8</p>
-  <p>604-991-2922 | info@veromotorgroup.com</p>
-</footer>
-
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
 </html>
