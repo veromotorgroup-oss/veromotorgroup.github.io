@@ -13,27 +13,27 @@
   },
   {
     "id": "v002",
-    "year": "2019",
-    "make": "Land Rover",
-    "model": "Sport SVR",
-    "price": "59900",
-    "mileage": "55,500 km",
-    "type": "SUV",
+    "year": "2024",
+    "make": "Ford",
+    "model": "F-350 Platinum Dually",
+    "price": "Contact for pricing",
+    "mileage": "72,000 km",
+    "type": "Truck",
     "image": "placeholder.jpg",
-    "description": "High-performance suv with low mileage and excellent exhaust.",
-    "carfax": "One previous owner, no accidents"
+    "description": "Platinum Dually. Contact Vero Motor Group for details.",
+    "carfax": "No accidents"
   },
   {
     "id": "v003",
-    "year": "2023",
-    "make": "Ford",
-    "model": "F350",
-    "price": "87000",
-    "mileage": "40,813 km",
-    "type": "Truck",
+    "year": "2021",
+    "make": "Mercedes-Benz",
+    "model": "GLE 63 S",
+    "price": "Contact for pricing",
+    "mileage": "35,000 km",
+    "type": "SUV",
     "image": "placeholder.jpg",
-    "description": "Work Horse low mileage and excellent condition.",
-    "carfax": "One previous owner, no accidents"
+    "description": "AMG GLE 63 S. Contact Vero Motor Group for details.",
+    "carfax": "No accidents"
   },
   {
     "id": "v004",
@@ -48,5 +48,3 @@
     "carfax": "One previous owner, no accidents"
   }
 ]
-
-
