@@ -39,3 +39,46 @@ footer .tagline{color:#dfc27d;letter-spacing:.15em;text-transform:uppercase;font
 .hero-copy p{position:relative;z-index:2;margin-top:0}
 .hero-actions{position:relative;z-index:2}
 @media(max-width:650px){.hero-copy{padding:80px 20px 58px}.hero-copy h1{font-size:clamp(2.8rem,12vw,4.2rem);line-height:1.08;margin-bottom:20px}.hero-copy .eyebrow{font-size:.64rem;letter-spacing:.16em;margin-bottom:16px}.hero-copy p{font-size:1rem;line-height:1.55;margin-bottom:24px}}
+
+
+/* Keep the homepage message clear of the vehicle photography */
+.hero-home{
+  background-position:right center;
+}
+.hero-home:before{
+  background:
+    linear-gradient(90deg,
+      rgba(0,0,0,.99) 0%,
+      rgba(0,0,0,.96) 34%,
+      rgba(0,0,0,.82) 49%,
+      rgba(0,0,0,.28) 70%,
+      rgba(0,0,0,.08) 100%),
+    linear-gradient(0deg,rgba(0,0,0,.58),transparent 58%);
+}
+.hero-copy > .eyebrow,
+.hero-copy > h1,
+.hero-copy > p,
+.hero-copy > .hero-actions{
+  max-width:58%;
+}
+.hero-copy h1{
+  font-size:clamp(3.1rem,7.1vw,6.2rem);
+}
+@media(max-width:900px){
+  .hero-copy > .eyebrow,
+  .hero-copy > h1,
+  .hero-copy > p,
+  .hero-copy > .hero-actions{max-width:68%}
+}
+@media(max-width:650px){
+  .hero-home{background-position:66% center}
+  .hero-home:before{
+    background:
+      linear-gradient(90deg,rgba(0,0,0,.98) 0%,rgba(0,0,0,.91) 48%,rgba(0,0,0,.56) 100%),
+      linear-gradient(0deg,rgba(0,0,0,.68),transparent 65%);
+  }
+  .hero-copy > .eyebrow,
+  .hero-copy > h1,
+  .hero-copy > p,
+  .hero-copy > .hero-actions{max-width:100%}
+}
