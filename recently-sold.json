@@ -1,0 +1,290 @@
+[
+  {
+    "id": 1,
+    "year": 2025,
+    "make": "Audi",
+    "model": "Q5",
+    "mileage": "6,039 km",
+    "description": "Sourced a nearly new Audi Q5 for our client, finding the right vehicle while keeping their budget and expectations in mind.",
+    "source": "sourced"
+  },
+  {
+    "id": 2,
+    "year": 2023,
+    "make": "Lexus",
+    "model": "RX 350 Luxury",
+    "mileage": "27,588 km",
+    "description": "Helped our client secure the Lexus RX 350 Luxury they were looking for, making the search and purchasing process simple from start to finish.",
+    "source": "sourced"
+  },
+  {
+    "id": 3,
+    "year": 2025,
+    "make": "Mercedes-Benz",
+    "model": "Sprinter 2500 Cargo 170-inch High Roof",
+    "mileage": "47 km",
+    "description": "Our client needed a specific commercial configuration. We sourced a virtually brand-new Sprinter and made the process straightforward.",
+    "source": "sourced"
+  },
+  {
+    "id": 4,
+    "year": 2021,
+    "make": "Ford",
+    "model": "F-150 Platinum EcoBoost",
+    "mileage": null,
+    "description": "Successfully sold from our inventory, connecting another customer with a premium F-150 Platinum.",
+    "source": "inventory"
+  },
+  {
+    "id": 5,
+    "year": 2026,
+    "make": "Ram",
+    "model": "1500 Tungsten",
+    "mileage": "21 km",
+    "description": "We worked through available options, negotiated on our client's behalf and secured a competitive deal on a brand-new Ram 1500 Tungsten.",
+    "source": "sourced"
+  },
+  {
+    "id": 6,
+    "year": 2015,
+    "make": "Mercedes-Benz",
+    "model": "CLS 63 S AMG",
+    "mileage": "126,272 km",
+    "description": "Successfully sold from our inventory, bringing another distinctive AMG performance vehicle to its next owner.",
+    "source": "inventory"
+  },
+  {
+    "id": 7,
+    "year": 2017,
+    "make": "Mercedes-Benz",
+    "model": "C 63 S AMG Cabriolet",
+    "mileage": "47,892 km",
+    "description": "Helped our client track down a C 63 S Cabriolet, finding the right combination of performance, style and value.",
+    "source": "sourced"
+  },
+  {
+    "id": 8,
+    "year": 2022,
+    "make": "Ford",
+    "model": "F-150 Lariat 2.7L EcoBoost",
+    "mileage": "83,450 km",
+    "description": "Successfully sold from our inventory, helping another customer find the right truck for their needs.",
+    "source": "inventory"
+  },
+  {
+    "id": 9,
+    "year": 2025,
+    "make": "Ford",
+    "model": "F-150 Lightning Lariat",
+    "mileage": "896 km",
+    "description": "Our client was looking for an electric pickup with virtually no kilometres. We sourced the right Lightning Lariat and helped make it happen.",
+    "source": "sourced"
+  },
+  {
+    "id": 10,
+    "year": 2026,
+    "make": "Mercedes-Benz",
+    "model": "Sprinter 2500 Cargo 170-inch High Roof",
+    "mileage": "87 km",
+    "description": "Another successful commercial vehicle acquisition, helping our client secure a nearly brand-new Sprinter in their preferred configuration.",
+    "source": "sourced"
+  },
+  {
+    "id": 11,
+    "year": 2015,
+    "make": "Mercedes-Benz",
+    "model": "C 63 S AMG First Edition",
+    "mileage": "97,892 km",
+    "description": "Successfully sold from our inventory, connecting an AMG enthusiast with a distinctive First Edition model.",
+    "source": "inventory"
+  },
+  {
+    "id": 12,
+    "year": 1998,
+    "make": "Mercedes-Benz",
+    "model": "SL 500",
+    "mileage": "135,826 km",
+    "description": "Helped our client find a classic Mercedes-Benz SL 500, sourcing a vehicle that matched their interest in timeless automotive design.",
+    "source": "sourced"
+  },
+  {
+    "id": 13,
+    "year": 2021,
+    "make": "Audi",
+    "model": "RS 7",
+    "mileage": "11,876 km",
+    "description": "Located an exceptionally low-kilometre RS 7 for our client, making the process of securing this performance vehicle seamless.",
+    "source": "sourced"
+  },
+  {
+    "id": 14,
+    "year": 2026,
+    "make": "Chevrolet",
+    "model": "Corvette 1LT",
+    "mileage": "3,200 km",
+    "description": "Our client had their sights set on a Corvette. We helped source the right example and put together a competitive deal.",
+    "source": "sourced"
+  },
+  {
+    "id": 15,
+    "year": 2019,
+    "make": "Honda",
+    "model": "Accord Touring",
+    "mileage": "77,829 km",
+    "description": "Found the right Accord Touring for our client, making sure their search ended with a vehicle that fit their needs and budget.",
+    "source": "sourced"
+  },
+  {
+    "id": 16,
+    "year": 2019,
+    "make": "Land Rover",
+    "model": "Range Rover Sport SVR",
+    "mileage": "52,811 km",
+    "description": "Successfully sold from our inventory, delivering another high-performance luxury SUV to its next owner.",
+    "source": "inventory"
+  },
+  {
+    "id": 17,
+    "year": 2026,
+    "make": "Land Rover",
+    "model": "Range Rover P530",
+    "mileage": "31 km",
+    "description": "We worked to beat competing quotes and secured a virtually brand-new Range Rover P530 for our client.",
+    "source": "sourced"
+  },
+  {
+    "id": 18,
+    "year": 2026,
+    "make": "Land Rover",
+    "model": "Defender P400",
+    "mileage": "22 km",
+    "description": "Helped our client get into a brand-new Defender P400, handling the sourcing and negotiations to make the deal come together.",
+    "source": "sourced"
+  },
+  {
+    "id": 19,
+    "year": 2014,
+    "make": "Ram",
+    "model": "1500 Laramie",
+    "mileage": "99,756 km",
+    "description": "Successfully sold from our inventory, helping another customer get behind the wheel of a Ram 1500 Laramie.",
+    "source": "inventory"
+  },
+  {
+    "id": 20,
+    "year": 2023,
+    "make": "Ford",
+    "model": "F-150 Lightning Lariat Standard Range",
+    "mileage": "56,879 km",
+    "description": "Successfully sold from our inventory, helping another customer make the move into an all-electric pickup.",
+    "source": "inventory"
+  },
+  {
+    "id": 21,
+    "year": 2026,
+    "make": "Ford",
+    "model": "F-150 Lariat PowerBoost",
+    "mileage": "10 km",
+    "description": "We took on competing quotes and worked to secure a better deal for our client on a brand-new F-150 Lariat PowerBoost.",
+    "source": "sourced"
+  },
+  {
+    "id": 22,
+    "year": 2026,
+    "make": "Ram",
+    "model": "1500 Tungsten",
+    "mileage": "30 km",
+    "description": "We compared available offers, negotiated on our client's behalf and secured a competitive deal on a new Ram Tungsten.",
+    "source": "sourced"
+  },
+  {
+    "id": 23,
+    "year": 2026,
+    "make": "Mercedes-Benz",
+    "model": "eSprinter 170-inch High Roof",
+    "mileage": "24 km",
+    "description": "Helped our client source an all-electric commercial van in their preferred configuration, simplifying the process from sourcing to delivery.",
+    "source": "sourced"
+  },
+  {
+    "id": 24,
+    "year": 2022,
+    "make": "Ram",
+    "model": "1500 Sport",
+    "mileage": "133,789 km",
+    "description": "Successfully sold from our inventory, connecting another customer with a Ram 1500 Sport.",
+    "source": "inventory"
+  },
+  {
+    "id": 25,
+    "year": 2026,
+    "make": "Ram",
+    "model": "3500 Limited",
+    "mileage": "22 km",
+    "description": "Our client wanted a brand-new heavy-duty truck. We sourced the Ram 3500 Limited and worked to secure a competitive arrangement.",
+    "source": "sourced"
+  },
+  {
+    "id": 26,
+    "year": 2025,
+    "make": "Ram",
+    "model": "3500 Limited Mega Cab",
+    "mileage": "3,300 km",
+    "description": "Helped our client secure a nearly new Ram 3500 Limited Mega Cab, finding the right truck without the usual dealership back-and-forth.",
+    "source": "sourced"
+  },
+  {
+    "id": 27,
+    "year": 2024,
+    "make": "Ford",
+    "model": "Mustang Mach-E",
+    "mileage": "4,800 km",
+    "description": "Sourced a low-kilometre Mustang Mach-E for our client, making the transition into an electric vehicle simple and convenient.",
+    "source": "sourced"
+  },
+  {
+    "id": 28,
+    "year": 2019,
+    "make": "Mercedes-Benz",
+    "model": "C 63 S AMG Coupe",
+    "mileage": "65,698 km",
+    "description": "Successfully sold from our inventory, connecting another AMG enthusiast with a C 63 S Coupe.",
+    "source": "inventory"
+  },
+  {
+    "id": 29,
+    "year": 2025,
+    "make": "Ford",
+    "model": "F-150 Lightning XLT",
+    "mileage": "14,582 km",
+    "description": "Successfully sold from our inventory, delivering another all-electric pickup to its next owner.",
+    "source": "inventory"
+  },
+  {
+    "id": 30,
+    "year": 2025,
+    "make": "Lexus",
+    "model": "RX 350h Executive",
+    "mileage": "13,788 km",
+    "description": "Worked with our client to source a low-kilometre RX 350h Executive, securing the right vehicle while keeping value at the forefront.",
+    "source": "sourced"
+  },
+  {
+    "id": 31,
+    "year": 2022,
+    "make": "GMC",
+    "model": "Sierra 3500HD Denali",
+    "mileage": "78,981 km",
+    "description": "Successfully sold from our inventory, delivering another premium heavy-duty truck to its next owner.",
+    "source": "inventory"
+  },
+  {
+    "id": 32,
+    "year": 2022,
+    "make": "BMW",
+    "model": "M340i",
+    "mileage": "56,000 km",
+    "description": "Successfully sold from our inventory, connecting another customer with a BMW M340i and showcasing Vero's range of performance vehicles.",
+    "source": "inventory"
+  }
+]
