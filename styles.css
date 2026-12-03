@@ -29,3 +29,13 @@
 footer .tagline{color:#dfc27d;letter-spacing:.15em;text-transform:uppercase;font-size:.72rem;margin-bottom:12px}
 @media(max-width:900px){#inventory-container{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.about-container,.contact-container{margin:26px 14px;padding:22px 18px}#inventory-container{grid-template-columns:1fr;padding:25px 16px 55px}.vehicle-container{margin:26px 14px;padding:16px}.vehicle-container img{min-height:220px;height:260px}}
+
+/* Homepage hero spacing and stacking fix */
+.hero-home{align-items:flex-end;overflow:hidden}
+.hero-home:before{z-index:0;pointer-events:none}
+.hero-copy{position:relative;z-index:1;display:flex;flex-direction:column;align-items:flex-start;gap:0}
+.hero-copy h1{display:block;position:relative;z-index:2;line-height:1.08;margin:0 0 24px;max-width:900px;overflow:visible}
+.hero-copy h1 span{display:inline-block;padding-top:.04em}
+.hero-copy p{position:relative;z-index:2;margin-top:0}
+.hero-actions{position:relative;z-index:2}
+@media(max-width:650px){.hero-copy{padding:80px 20px 58px}.hero-copy h1{font-size:clamp(2.8rem,12vw,4.2rem);line-height:1.08;margin-bottom:20px}.hero-copy .eyebrow{font-size:.64rem;letter-spacing:.16em;margin-bottom:16px}.hero-copy p{font-size:1rem;line-height:1.55;margin-bottom:24px}}
