@@ -20,6 +20,7 @@ main{max-width:1240px;margin:auto;padding:36px 28px 90px}.toolbar{display:flex;j
 footer{border-top:1px solid var(--line);background:#0d0d0d;padding:28px;text-align:center;color:#999;font-size:.82rem}footer p{margin:5px 0}
 @media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){nav{padding:12px 18px;align-items:flex-start;flex-direction:column;gap:10px}.logo img{height:48px}nav ul{gap:15px;flex-wrap:wrap}nav a{font-size:.8rem}.hero{padding:52px 20px 34px}.stats{gap:24px}.stat strong{font-size:1.5rem}main{padding:26px 16px 60px}.grid{grid-template-columns:1fr}.visual{height:135px}.toolbar{align-items:stretch}.search{width:100%}}
+.car-photo{padding:0;height:220px;cursor:pointer;border:0;width:100%;display:block;position:relative;background:#111}.car-photo img{width:100%;height:100%;object-fit:cover}.car-photo span{position:absolute;bottom:10px;right:10px;background:#111d;color:white;padding:6px 10px}.photo-dialog{background:#111;color:white;border:1px solid #76633c;width:min(95vw,1000px);padding:12px}.photo-dialog::backdrop{background:#000d}.photo-dialog img{width:100%;height:70vh;object-fit:contain}.photo-controls{display:flex;justify-content:space-between;align-items:center;gap:12px}.photo-controls button{background:#222;color:white;border:1px solid #76633c;padding:10px 16px;cursor:pointer}
 </style>
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -46,7 +47,9 @@ footer{border-top:1px solid var(--line);background:#0d0d0d;padding:28px;text-ali
 <section class="grid" id="vehicles" aria-label="Recently sold vehicles"><p class="empty">Loading recently sold vehicles…</p></section>
 </main>
 <footer><p>© <span id="year"></span> Vero Motor Group. All Rights Reserved.</p><p>Surrey, BC · 604-991-2922 · info@veromotorgroup.com</p><p>Start Moving Different.</p></footer>
+<dialog class="photo-dialog" id="photoDialog"><div class="photo-controls"><span id="photoCount"></span><button id="photoClose" aria-label="Close gallery">Close ×</button></div><img id="galleryPhoto" alt="2019 Mercedes-Benz C 63 S AMG Coupe"><div class="photo-controls"><button id="photoPrev">← Previous</button><button id="photoNext">Next →</button></div></dialog>
 <script>
+const coupePhotos=["IMG_6643 2.JPG","IMG_6644.JPG","IMG_6646 2.JPG","IMG_6648.JPG","IMG_6650.JPG","IMG_6651.JPG","IMG_6656 2.JPG","IMG_6659 2.JPG"];let photoIndex=0;const photoDialog=document.getElementById('photoDialog');function showPhoto(){document.getElementById('galleryPhoto').src=encodeURI(coupePhotos[photoIndex]);document.getElementById('photoCount').textContent=(photoIndex+1)+' / '+coupePhotos.length;}function openCoupeGallery(){photoIndex=0;showPhoto();photoDialog.showModal();}function movePhoto(n){photoIndex=(photoIndex+n+coupePhotos.length)%coupePhotos.length;showPhoto();}document.getElementById('photoClose').onclick=()=>photoDialog.close();document.getElementById('photoPrev').onclick=()=>movePhoto(-1);document.getElementById('photoNext').onclick=()=>movePhoto(1);photoDialog.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')movePhoto(-1);if(e.key==='ArrowRight')movePhoto(1);});
 let vehicles=[];let activeFilter='all';
 const grid=document.getElementById('vehicles'),search=document.getElementById('search'),count=document.getElementById('count');
 function render(){
@@ -55,7 +58,7 @@ function render(){
  count.textContent=`Showing ${shown.length} of ${vehicles.length} vehicles`;
  if(!shown.length){grid.innerHTML='<p class="empty">No matching vehicles. Try another search.</p>';return;}
  grid.innerHTML=shown.map(v=>`<article class="card">
- <div class="visual" role="group" aria-label="Vero Motor Group sold vehicle placeholder for ${v.year} ${v.make} ${v.model}"><img class="visual-logo" src="images/logo.jpg" alt="Vero Motor Group"><span class="sold">SOLD</span></div>
+ ${v.id===28?`<button class="car-photo" onclick="openCoupeGallery()" aria-label="View C63 S Coupe photo gallery"><img loading="lazy" src="${encodeURI(coupePhotos[0])}" alt="2019 Mercedes-Benz C 63 S AMG Coupe"><span>View ${coupePhotos.length} photos · SOLD</span></button>`:`<div class="visual" role="group" aria-label="Vero Motor Group sold vehicle placeholder for ${v.year} ${v.make} ${v.model}"><img class="visual-logo" src="images/logo.jpg" alt="Vero Motor Group"><span class="sold">SOLD</span></div>`}
  <div class="card-body"><div class="meta"><span>${v.year}</span><span>${v.source==='inventory'?'Vero inventory':'Client sourced'}</span></div>
  <h2>${v.make} ${v.model}</h2>${v.mileage?`<p class="mileage">${v.mileage}</p>`:''}<p class="desc">${v.description}</p>
  <div class="source">${v.source==='inventory'?'Sold from Vero inventory':'Sourced for a client'}</div></div></article>`).join('');
