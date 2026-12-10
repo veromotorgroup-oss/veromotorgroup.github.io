@@ -286,5 +286,23 @@
     "mileage": "56,000 km",
     "description": "Successfully sold from our inventory, connecting another customer with a BMW M340i and showcasing Vero's range of performance vehicles.",
     "source": "inventory"
+  },
+  {
+    "id": 33,
+    "year": 2023,
+    "make": "Ford",
+    "model": "F-150 Lightning XLT Extended Range",
+    "mileage": "77,000 km",
+    "description": "Successfully sold from our inventory, connecting another customer with an extended-range all-electric pickup.",
+    "source": "inventory"
+  },
+  {
+    "id": 34,
+    "year": 2026,
+    "make": "Honda",
+    "model": "Civic Sport Hybrid",
+    "mileage": null,
+    "description": "Helped our client secure a Honda Civic Sport Hybrid, simplifying the vehicle sourcing and purchasing process.",
+    "source": "sourced"
   }
 ]
