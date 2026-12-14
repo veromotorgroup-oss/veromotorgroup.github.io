@@ -56,7 +56,7 @@ function render(){
  count.textContent=`Showing ${shown.length} of ${vehicles.length} vehicles`;
  if(!shown.length){grid.innerHTML='<p class="empty">No matching vehicles. Try another search.</p>';return;}
  grid.innerHTML=shown.map(v=>`<article class="card" tabindex="0" role="link" aria-label="View ${v.year} ${v.make} ${v.model}" onclick="window.location.href='vehicle.html?id=${encodeURIComponent(v.id)}'" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.location.href='vehicle.html?id=${encodeURIComponent(v.id)}'}">
- <div class="visual" role="group" aria-label="Vero Motor Group available vehicle placeholder"><img class="visual-logo" src="images/logo.jpg" alt="Vero Motor Group"><span class="available">AVAILABLE</span></div>
+ ${v.id==='v003'?`<div style="height:220px;position:relative;overflow:hidden"><img loading="lazy" src="images/${v.image}" alt="2021 Mercedes-Benz GLE 63 S" style="width:100%;height:100%;object-fit:cover"><span class="available" style="position:absolute;right:10px;bottom:10px">AVAILABLE</span></div>`:`<div class="visual" role="group" aria-label="Vero Motor Group available vehicle placeholder"><img class="visual-logo" src="images/logo.jpg" alt="Vero Motor Group"><span class="available">AVAILABLE</span></div>`}
  <div class="card-body"><div class="meta"><span>${v.year}</span><span>${v.type||'Vehicle'}</span></div>
  <h2>${v.make} ${v.model}</h2><p class="mileage">${v.mileage||''}</p><p class="price">${v.price==='Contact for pricing'?v.price:'$'+v.price}</p><p class="desc">${v.description||'Contact Vero Motor Group for details.'}</p>
  <div class="source">${v.carfax||'Contact for details'}</div></div></article>`).join('');
