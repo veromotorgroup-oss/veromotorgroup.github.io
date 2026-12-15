@@ -5,7 +5,7 @@
     "make": "Audi",
     "model": "RS 7",
     "mileage": "11,876 km",
-    "description": "At only 11,876 km, this RS 7 was an exceptional low-kilometre find. We located it for our client through our sourcing service.",
+    "description": "Located an exceptionally low-kilometre RS 7 for our client.",
     "source": "sourced"
   },
   {
@@ -14,7 +14,7 @@
     "make": "Ford",
     "model": "F-150 Lariat",
     "mileage": "10 km",
-    "description": "We took on competing dealership quotes to pursue a better deal for our client on this brand-new F-150 Lariat.",
+    "description": "Worked to beat competing quotes on a brand-new F-150 Lariat for our client.",
     "source": "sourced"
   },
   {
@@ -23,7 +23,7 @@
     "make": "Land Rover",
     "model": "Range Rover P530",
     "mileage": "31 km",
-    "description": "A brand-new Range Rover P530 with only 31 km. We worked to beat competing dealership quotes on this acquisition.",
+    "description": "Secured a brand-new Range Rover P530 after working to beat competing dealership quotes.",
     "source": "sourced"
   },
   {
@@ -32,7 +32,7 @@
     "make": "Mercedes-Benz",
     "model": "C 63 S AMG Coupe",
     "mileage": "65,698 km",
-    "description": "This C 63 S Coupe was part of our own inventory, pairing AMG's twin-turbo V8 with two-door styling.",
+    "description": "This AMG Coupe, powered by a twin-turbo V8, was sold from our inventory.",
     "source": "inventory"
   },
   {
@@ -41,7 +41,7 @@
     "make": "GMC",
     "model": "Sierra 3500HD Denali",
     "mileage": "78,981 km",
-    "description": "From our inventory, this Sierra combined 3500HD capability with the premium appointments of the Denali trim.",
+    "description": "This Sierra 3500HD Denali combined heavy-duty capability with a premium interior and was sold from our inventory.",
     "source": "inventory"
   },
   {
@@ -50,7 +50,7 @@
     "make": "Lexus",
     "model": "RX 350 Luxury",
     "mileage": "27,588 km",
-    "description": "The Luxury trim was the focus of this Lexus search. We located the RX 350 for our client with 27,588 km.",
+    "description": "Located a Lexus RX 350 in the Luxury trim requested by our client.",
     "source": "sourced"
   },
   {
@@ -59,7 +59,7 @@
     "make": "Ram",
     "model": "1500 Tungsten",
     "mileage": "21 km",
-    "description": "We negotiated on our client's behalf to secure this brand-new Tungsten, the flagship of the Ram 1500 lineup.",
+    "description": "Negotiated a competitive deal for our client on a brand-new Ram 1500 Tungsten.",
     "source": "sourced"
   },
   {
@@ -68,7 +68,7 @@
     "make": "Audi",
     "model": "Q5",
     "mileage": "6,039 km",
-    "description": "With just 6,039 km, this Q5 offered a low-kilometre entry into Audi ownership. We located it with our client's budget in mind.",
+    "description": "Sourced a low-kilometre Audi Q5 that fit our client's budget.",
     "source": "sourced"
   },
   {
@@ -77,7 +77,7 @@
     "make": "Ford",
     "model": "F-150 Lightning XLT Extended Range",
     "mileage": "77,000 km",
-    "description": "The extended-range battery set this XLT apart. It was sold from our inventory with 77,000 km.",
+    "description": "Sold from our inventory, this Lightning XLT featured the extended-range battery.",
     "source": "inventory"
   },
   {
@@ -86,7 +86,7 @@
     "make": "Land Rover",
     "model": "Range Rover Sport SVR",
     "mileage": "52,811 km",
-    "description": "The supercharged V8 and distinctive SVR styling made this Range Rover Sport a standout among our pre-owned SUVs.",
+    "description": "This supercharged Range Rover Sport SVR was part of our pre-owned performance inventory.",
     "source": "inventory"
   },
   {
@@ -95,7 +95,7 @@
     "make": "BMW",
     "model": "M340i",
     "mileage": "56,000 km",
-    "description": "BMW's turbocharged inline-six made this M340i a notable sport sedan in our pre-owned lineup.",
+    "description": "A turbocharged six-cylinder M340i sold through our pre-owned inventory.",
     "source": "inventory"
   },
   {
@@ -104,7 +104,7 @@
     "make": "Mercedes-Benz",
     "model": "Sprinter 2500 Cargo 170-inch High Roof",
     "mileage": "87 km",
-    "description": "We located a brand-new Sprinter 2500 Cargo in the long-wheelbase, high-roof configuration requested by our client.",
+    "description": "Secured a brand-new Sprinter 2500 Cargo in our client's preferred configuration.",
     "source": "sourced"
   },
   {
@@ -113,7 +113,7 @@
     "make": "Chevrolet",
     "model": "Corvette 1LT",
     "mileage": "3,200 km",
-    "description": "Our client's search for a Corvette led us to this 1LT with just 3,200 km. We also worked on securing a competitive deal.",
+    "description": "Sourced a low-kilometre Corvette 1LT and worked to negotiate a competitive price.",
     "source": "sourced"
   },
   {
@@ -122,7 +122,7 @@
     "make": "Mercedes-Benz",
     "model": "C 63 S AMG Cabriolet",
     "mileage": "47,892 km",
-    "description": "Open-top AMG motoring was the focus of this acquisition. We tracked down a C 63 S Cabriolet with just 47,892 km.",
+    "description": "Tracked down a low-kilometre C 63 S Cabriolet for our client.",
     "source": "sourced"
   },
   {
@@ -131,7 +131,7 @@
     "make": "Ford",
     "model": "F-150 Platinum EcoBoost",
     "mileage": null,
-    "description": "The Platinum trim and EcoBoost powertrain made this F-150 a premium pickup in our pre-owned inventory.",
+    "description": "Sold from our inventory, this Platinum offered a premium interior and EcoBoost power.",
     "source": "inventory"
   },
   {
@@ -140,7 +140,7 @@
     "make": "Ford",
     "model": "Mustang Mach-E",
     "mileage": "4,800 km",
-    "description": "With only 4,800 km, this Mustang Mach-E was a low-kilometre electric crossover located through our sourcing service.",
+    "description": "Sourced a low-kilometre Mustang Mach-E for our client.",
     "source": "sourced"
   },
   {
@@ -149,7 +149,7 @@
     "make": "Ram",
     "model": "3500 Limited",
     "mileage": "22 km",
-    "description": "Heavy-duty capability and Limited trim came together in this brand-new Ram 3500, sourced with a focus on competitive pricing.",
+    "description": "Located a brand-new Ram 3500 Limited and negotiated on our client's behalf.",
     "source": "sourced"
   },
   {
@@ -158,7 +158,7 @@
     "make": "Mercedes-Benz",
     "model": "SL 500",
     "mileage": "135,826 km",
-    "description": "Not every search is for a modern vehicle. This classic SL 500 brought an entirely different era of Mercedes-Benz motoring to our sold portfolio.",
+    "description": "Our client was looking for a classic Mercedes-Benz SL 500, and we found one.",
     "source": "sourced"
   },
   {
@@ -167,7 +167,7 @@
     "make": "Ram",
     "model": "1500 Tungsten",
     "mileage": "30 km",
-    "description": "Another brand-new Tungsten, this time with 30 km. Comparing available offers was a key part of the acquisition.",
+    "description": "Compared dealership offers to secure another brand-new Ram 1500 Tungsten.",
     "source": "sourced"
   },
   {
@@ -176,7 +176,7 @@
     "make": "Ford",
     "model": "F-150 Lariat 2.7L EcoBoost",
     "mileage": "83,450 km",
-    "description": "This Lariat paired the 2.7L EcoBoost with the versatility of a full-size pickup and was sold through our pre-owned inventory.",
+    "description": "Sold from our inventory, this Lariat featured the 2.7L EcoBoost engine.",
     "source": "inventory"
   },
   {
@@ -185,7 +185,7 @@
     "make": "Lexus",
     "model": "RX 350h Executive",
     "mileage": "13,788 km",
-    "description": "The Executive package and hybrid powertrain were the highlights of this RX 350h acquisition. We located an example with 13,788 km.",
+    "description": "Located a low-kilometre RX 350h with the Executive package.",
     "source": "sourced"
   },
   {
@@ -194,7 +194,7 @@
     "make": "Mercedes-Benz",
     "model": "C 63 S AMG First Edition",
     "mileage": "97,892 km",
-    "description": "The distinctive First Edition trim set this C 63 S apart from other AMGs in our pre-owned inventory.",
+    "description": "A distinctive C 63 S First Edition sold directly from our inventory.",
     "source": "inventory"
   },
   {
@@ -203,7 +203,7 @@
     "make": "Ram",
     "model": "3500 Limited Mega Cab",
     "mileage": "3,300 km",
-    "description": "The Mega Cab configuration was a defining feature of this low-kilometre Ram 3500 Limited, which we sourced for our client.",
+    "description": "Found a low-kilometre Ram 3500 Limited in the Mega Cab configuration.",
     "source": "sourced"
   },
   {
@@ -212,7 +212,7 @@
     "make": "Ford",
     "model": "F-150 Lightning Lariat",
     "mileage": "896 km",
-    "description": "A brand-new Lightning Lariat sourced for a client looking to make the move to an electric pickup.",
+    "description": "Located a brand-new Lightning Lariat for a client looking for an electric pickup.",
     "source": "sourced"
   },
   {
@@ -221,7 +221,7 @@
     "make": "Land Rover",
     "model": "Defender P400",
     "mileage": "22 km",
-    "description": "For this brand-new Defender P400, we handled the vehicle search and negotiations on our client's behalf.",
+    "description": "Handled the sourcing and negotiations for our client's brand-new Defender P400.",
     "source": "sourced"
   },
   {
@@ -230,7 +230,7 @@
     "make": "Mercedes-Benz",
     "model": "CLS 63 S AMG",
     "mileage": "126,272 km",
-    "description": "A twin-turbo V8 and distinctive four-door coupe styling made this CLS 63 S a memorable part of our inventory.",
+    "description": "This V8-powered CLS 63 S was sold from our pre-owned inventory.",
     "source": "inventory"
   },
   {
@@ -239,7 +239,7 @@
     "make": "Ram",
     "model": "1500 Sport",
     "mileage": "133,789 km",
-    "description": "This Ram 1500 Sport represented the everyday truck segment of our pre-owned inventory.",
+    "description": "A Ram 1500 Sport sold from our selection of pre-owned trucks.",
     "source": "inventory"
   },
   {
@@ -248,7 +248,7 @@
     "make": "Mercedes-Benz",
     "model": "Sprinter 2500 Cargo 170-inch High Roof",
     "mileage": "47 km",
-    "description": "A specific commercial configuration called for a targeted search: a brand-new Sprinter with the 170-inch wheelbase and high roof.",
+    "description": "Sourced a brand-new Sprinter for a client requiring the 170-inch wheelbase and high roof.",
     "source": "sourced"
   },
   {
@@ -257,7 +257,7 @@
     "make": "Honda",
     "model": "Civic Sport Hybrid",
     "mileage": "48 km",
-    "description": "A brand-new Civic Sport Hybrid with just 48 km, sourced for our client as an efficient everyday vehicle.",
+    "description": "Helped our client purchase a brand-new Civic Sport Hybrid.",
     "source": "sourced"
   },
   {
@@ -266,7 +266,7 @@
     "make": "Ford",
     "model": "F-150 Lightning XLT",
     "mileage": "14,582 km",
-    "description": "An XLT with 14,582 km, this Lightning added another all-electric option to our pre-owned truck sales.",
+    "description": "Sold from our pre-owned inventory, this Lightning XLT was another addition to our electric truck sales.",
     "source": "inventory"
   },
   {
@@ -275,7 +275,7 @@
     "make": "Mercedes-Benz",
     "model": "eSprinter 170-inch High Roof",
     "mileage": "24 km",
-    "description": "Our commercial sourcing extends to electric vehicles, including this brand-new eSprinter in the 170-inch high-roof configuration.",
+    "description": "Sourced a brand-new electric Sprinter in the 170-inch high-roof configuration.",
     "source": "sourced"
   },
   {
@@ -284,7 +284,7 @@
     "make": "Honda",
     "model": "Accord Touring",
     "mileage": "77,829 km",
-    "description": "We found an Accord in the Touring trim, balancing everyday practicality with the features and budget our client was looking for.",
+    "description": "Found an Accord Touring that matched our client's preferences and budget.",
     "source": "sourced"
   },
   {
@@ -293,7 +293,7 @@
     "make": "Ford",
     "model": "F-150 Lightning Lariat Standard Range",
     "mileage": "56,879 km",
-    "description": "The standard-range battery and Lariat trim distinguished this Lightning from the other electric pickups we have sold.",
+    "description": "This standard-range Lightning Lariat was sold through our pre-owned inventory.",
     "source": "inventory"
   },
   {
@@ -302,7 +302,7 @@
     "make": "Ram",
     "model": "1500 Laramie",
     "mileage": "99,756 km",
-    "description": "An older-generation Ram with under 100,000 km, this Laramie was sold directly from our inventory.",
+    "description": "Sold directly from our inventory, this Laramie had under 100,000 km.",
     "source": "inventory"
   }
 ]
