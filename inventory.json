@@ -24,18 +24,6 @@
     "carfax": "No accidents"
   },
   {
-    "id": "v003",
-    "year": "2021",
-    "make": "Mercedes-Benz",
-    "model": "GLE 63 S",
-    "price": "Contact for pricing",
-    "mileage": "35,000 km",
-    "type": "SUV",
-    "image": "../2021%20gle63s.png",
-    "description": "AMG GLE 63 S. Contact Vero Motor Group for details.",
-    "carfax": "No accidents"
-  },
-  {
     "id": "v004",
     "year": "2023",
     "make": "FORD",
